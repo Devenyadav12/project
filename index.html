@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Comparison</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <img src="logo.png" alt="PriceCompare Logo">
+        <h2><i>PriceCompare</i></h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#deals">Hot Deals</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#tracker">Price Tracker</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button onclick="toggleMode()" class="mode-btn">🌙</button>
+    </nav>
+
+</header>
+
+<!-- HOME -->
+<section id="home" class="main">
+    <h1>Find Real Deals</h1>
+    <p>Compare prices across Amazon, Flipkart and more</p>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search Product...">
+        <button class="search-btn">Search</button>
+    </div>
+
+</section>
+
+<!-- HOT DEALS -->
+<section id="deals" class="deals">
+    <h2>🔥 Hot Deals</h2>
+
+    <div class="deal-container">
+        <div class="deal-card">Under ₹199</div>
+        <div class="deal-card">Under ₹499</div>
+        <div class="deal-card">Under ₹999</div>
+        <div class="deal-card">Under ₹1999</div>
+    </div>
+</section>
+<section id="products">
+    <h2>🛒 All Products</h2>
+    <div id="products-container"></div>
+</section>
+
+<!-- CATEGORIES -->
+<section id="categories" class="categories">
+    <h2>🛍 Shop By Category</h2>
+
+    <div class="category-container">
+        <div class="category-card">
+            <img src="mobile.jpeg" alt="Mobiles">
+            <p>Mobiles</p>
+        </div>
+
+        <div class="category-card">
+            <img src="laptop.jpeg" alt="Laptops">
+            <p>Laptops</p>
+        </div>
+
+        <div class="category-card">
+            <img src="electronics.jpeg" alt="Electronics">
+            <p>Electronics</p>
+        </div>
+        <div class="category-card">
+            <img src="sports.jpeg" alt="Sports">
+            <p>Sports</p>
+        </div>
+
+        <div class="category-card">
+            <img src="fashion.jpeg" alt="Fashion">
+            <p>Fashion</p>
+        </div>
+        
+
+        <div class="category-card">
+            <img src="beauty.jpeg" alt="Beauty">
+            <p>Beauty</p>
+    </div>
+    
+</section>
+
+<!-- PRICE TRACKER -->
+<section id="tracker" class="tracker">
+    <h2>📊 Price History Tracker</h2>
+
+    <input type="text" id="trackInput" placeholder="Enter product name">
+    <button onclick="trackPrice()" class="track-btn">Track Price</button>
+
+    <div id="history"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>📞 Contact Us</h2>
+    <p><strong>Developed by:</strong></p>
+    <p>Nitesh Kumar</p>
+    <p>Parvinder</p>
+    <p>Phone: +91 8607486008</p>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/nitesh-kumar-bb3437312/" target="_blank" class="linkedin">LinkedIn</a>
+        <a href="https://github.com/niteshrao1122" target="_blank" class="github">GitHub</a>
+        <a href="mailto:niteshrao1122004@gmail.com" class="gmail">Gmail</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 PriceCompare</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
